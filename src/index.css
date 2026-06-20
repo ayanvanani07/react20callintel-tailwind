@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@theme {
+  --font-outfit: "Outfit", sans-serif;
+  --font-jakarta: "Plus Jakarta Sans", sans-serif;
+  --animate-marquee: marquee 17s linear infinite;
+  --animate-ai-icon: animate-ai-icon 5s ease-in-out infinite;
+  --animate-voiceTimeline: voiceTimeline 1.1s ease-in-out infinite;
+  --animate-sparkIcon: sparkIcon 6s ease-in-out infinite;
+  --animate-callNowIconBtn: callNowIconBtn 3s ease-in-out infinite;
+  --animate-callIcon: callIcon 0.9s linear infinite;
+  --animate-lineBar: lineBar 3s ease-in-out infinite;
+
+  @keyframes marquee {
+    0% {
+      transform: translateX(100%);
+    }
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+
+  @keyframes animate-ai-icon {
+    0% {
+      transform: rotate(1deg) scale(1) translateY(0);
+    }
+
+    50% {
+      transform: rotate(5deg) scale(1.05) translateY(-15px);
+    }
+
+    100% {
+      transform: rotate(1deg) scale(1) translateY(0);
+    }
+  }
+
+  @keyframes voiceTimeline {
+    0% {
+      transform: scaleX(1);
+    }
+    50% {
+      transform: scaleX(1.09);
+    }
+    100% {
+      transform: scaleX(1);
+    }
+  }
+
+  @keyframes sparkIcon {
+    0% {
+      transform: scale(1) rotate(0deg);
+    }
+    50% {
+      transform: scale(1.05) rotate(15deg);
+    }
+    100% {
+      transform: scale(1) rotate(0deg);
+    }
+  }
+
+  @keyframes callNowIconBtn {
+    0% {
+      transform: scale(1) rotateX(0deg) rotateY(0deg) translateY(0);
+    }
+    50% {
+      transform: scale(1.023) rotateX(6deg) rotateY(-6deg) translateY(-6px);
+    }
+    100% {
+      transform: scale(1) rotateX(0deg) rotateY(0deg) translateY(0);
+    }
+  }
+
+  @keyframes callIcon {
+    0% {
+      transform: rotate(0deg);
+    }
+    25% {
+      transform: rotate(-8deg);
+    }
+    50% {
+      transform: rotate(-4deg);
+    }
+    75% {
+      transform: rotate(-0deg);
+    }
+    100% {
+      transform: rotate(0deg);
+    }
+  }
+
+  @keyframes lineBar {
+    0% {
+      transform: translateX(0);
+    }
+    50% {
+      transform: translateX(10px);
+    }
+    100% {
+      transform: translateX(0);
+    }
+  }
+}
